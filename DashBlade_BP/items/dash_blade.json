@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "custom:dash_blade",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.sword"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": 7,
+      "minecraft:durability": {
+        "max_durability": 500
+      },
+      "minecraft:icon": "dash_blade",
+      "minecraft:display_name": {
+        "value": "item.custom:dash_blade.name"
+      },
+      "minecraft:cooldown": {
+        "category": "dash_blade",
+        "duration": 1.5
+      }
+    }
+  }
+}
