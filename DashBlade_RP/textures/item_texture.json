@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "dash_blade",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "dash_blade": {
+      "textures": "textures/items/dash_blade"
+    }
+  }
+}

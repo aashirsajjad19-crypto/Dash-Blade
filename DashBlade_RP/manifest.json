@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Dash Blade RP",
+    "description": "Textures and text for the Dash Blade add-on.",
+    "uuid": "bdcd5996-47a8-4723-b770-81d381f6906c",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "07781d95-99be-4ac6-bb46-a68d4a3ebc92",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
