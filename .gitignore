@@ -1,0 +1,56 @@
+# ==========================================
+# bridge. v2 Compiler & Editor Cache
+# ==========================================
+# Dash compiler outputs (builds/dev and builds/dist)
+builds/
+
+# bridge. internal metadata, cache, & editor state
+.bridge/
+
+# Exported project & pack archives
+*.brproject
+*.mcaddon
+*.mcpack
+*.mcworld
+*.mctemplate
+
+# ==========================================
+# Script API (TypeScript / Node.js)
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# ==========================================
+# Asset & Image Editor Backups
+# ==========================================
+*.bbmodel.bak
+*.bbmodel~
+*.pdn
+*.psd
+*.ase
+*.aseprite
+*.xcf
+
+# ==========================================
+# OS & IDE Metadata
+# ==========================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# VS Code (optional if editing scripts outside bridge.)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
